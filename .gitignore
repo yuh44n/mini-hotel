@@ -1,0 +1,17 @@
+# Local config / env
+.env
+*.local
+
+# Logs & temp files
+*.log
+*.tmp
+cookies.txt
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
